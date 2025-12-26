@@ -1,5 +1,9 @@
 /* ------------- ARRAY BOOKS FOR SALE ----------------- */
 
+
+/* console.log("ARRAY BOOKS LOADED", forSaleBooks.length, orderedBooks.length); */
+
+
 export const forSaleBooks = [
   {
     name: `The Little Prince`,
