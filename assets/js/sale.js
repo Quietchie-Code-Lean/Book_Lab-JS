@@ -1,4 +1,4 @@
-export {forSaleBooks} from "./array_books.js";
+import {forSaleBooks} from "./array_books.js";
 
 const container = document.querySelector(`.for-sale-Container`);
 
@@ -35,6 +35,7 @@ export const sale = (forSaleBooks) =>{
     }
     container.innerHTML = HTMLcontent;
     
-sale(forSaleBooks);
-
+    
 };
+
+sale(forSaleBooks);

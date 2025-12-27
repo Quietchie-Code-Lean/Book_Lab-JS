@@ -1,4 +1,4 @@
-export {orderedBooks} from "./array_books.js";
+import {orderedBooks} from "./array_books.js";
 
 const container = document.querySelector(`.ordered-Container`);
 
